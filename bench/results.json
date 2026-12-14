@@ -1,0 +1,86 @@
+{
+  "codepoints": {
+    "total": 287313,
+    "probe_seconds": 87.42,
+    "probes_per_second": 3286,
+    "wcwidth_wrong": 3035,
+    "rule_wrong": 0
+  },
+  "strings": {
+    "total": 2127,
+    "ascii": 1007,
+    "non_ascii": 1120,
+    "wcwidth_wrong": 208,
+    "wcwidth_wrong_non_ascii": 208,
+    "rule_wrong": 0,
+    "examples": [
+      {
+        "text": "Bɛ̀nɛ̀",
+        "host": 6,
+        "wcwidth": 4
+      },
+      {
+        "text": "Diɔ̱k lätni",
+        "host": 11,
+        "wcwidth": 10
+      },
+      {
+        "text": "Kàmɛ̀rûn",
+        "host": 8,
+        "wcwidth": 7
+      },
+      {
+        "text": "Mɔ́ndi",
+        "host": 6,
+        "wcwidth": 5
+      },
+      {
+        "text": "Mọ́n",
+        "host": 4,
+        "wcwidth": 3
+      },
+      {
+        "text": "Oladalʉ́",
+        "host": 8,
+        "wcwidth": 7
+      },
+      {
+        "text": "Shɛ́rɛ́",
+        "host": 7,
+        "wcwidth": 5
+      },
+      {
+        "text": "Tháng Giêng",
+        "host": 12,
+        "wcwidth": 11
+      },
+      {
+        "text": "Thứ Tư",
+        "host": 7,
+        "wcwidth": 6
+      },
+      {
+        "text": "Wɛ́nɛsɛdɛ",
+        "host": 9,
+        "wcwidth": 8
+      },
+      {
+        "text": "Wẹ́nẹ́zdè",
+        "host": 9,
+        "wcwidth": 7
+      },
+      {
+        "text": "dimɔ́di",
+        "host": 7,
+        "wcwidth": 6
+      }
+    ]
+  },
+  "table": {
+    "rows": 280,
+    "columns": 4,
+    "wcwidth_misaligned": 87,
+    "rule_misaligned": 0
+  },
+  "locales": 928
+}
